@@ -1,0 +1,174 @@
+Date,Order ID,Customer,Product,Quantity,Unit price,Manager,Status
+2026-11-02,ORD-1000,Maple Dental,Keyboard,4,79,Sofia,Paid
+2026-11-02,ORD-1001,Brightline LLC,Keyboard,1,79,Anna,Paid
+2026-11-02,ORD-1002,Maple Dental,Webcam,2,65,Anna,Paid
+2026-11-02,ORD-1003,Harbor Cafe,Desk lamp,4,39,Mark,Paid
+2026-11-02,ORD-1004,Brightline LLC,Office chair,4,189,Sofia,Paid
+2026-11-03,ORD-1005,Maple Dental,Desk lamp,1,39,Anna,Paid
+2026-11-03,ORD-1006,Kettle & Co,Keyboard,3,79,Anna,Paid
+2026-11-03,ORD-1007,Maple Dental,Keyboard,3,79,Sofia,Paid
+2026-11-03,ORD-1008,Harbor Cafe,USB-C hub,2,35,Sofia,Paid
+2026-11-03,ORD-1009,Kettle & Co,Desk lamp,1,39,Mark,Paid
+2026-11-03,ORD-1010,Atlas Print,Desk lamp,1,39,Anna,Paid
+2026-11-04,ORD-1011,Harbor Cafe,USB-C hub,3,35,Mark,Paid
+2026-11-04,ORD-1012,Brightline LLC,Desk lamp,4,39,Sofia,Paid
+2026-11-04,ORD-1013,Northwind,Office chair,2,189,Anna,Paid
+2026-11-04,ORD-1014,Kettle & Co,Desk lamp,3,39,Sofia,Paid
+2026-11-04,ORD-1015,Kettle & Co,Monitor stand,3,49,Mark,Paid
+2026-11-05,ORD-1016,Harbor Cafe,USB-C hub,1,35,Sofia,Paid
+2026-11-06,ORD-1017,Pine Studio,USB-C hub,2,35,Anna,Paid
+2026-11-06,ORD-1018,Orbit Labs,Desk lamp,2,39,Sofia,Paid
+2026-11-06,ORD-1019,Brightline LLC,USB-C hub,4,35,Mark,Paid
+2026-11-06,ORD-1020,Brightline LLC,Keyboard,4,79,Sofia,Paid
+2026-11-07,ORD-1021,Harbor Cafe,USB-C hub,2,35,Anna,Paid
+2026-11-07,ORD-1022,Atlas Print,Monitor stand,2,49,Sofia,Cancelled
+2026-11-08,ORD-1023,Orbit Labs,Desk lamp,2,39,Sofia,Cancelled
+2026-11-08,ORD-1024,Atlas Print,Desk lamp,3,39,Mark,Paid
+2026-11-09,ORD-1025,Northwind,Monitor stand,1,49,Anna,Paid
+2026-11-09,ORD-1026,Maple Dental,Office chair,1,189,Sofia,Paid
+2026-11-09,ORD-1027,Atlas Print,Office chair,2,189,Anna,Paid
+2026-11-09,ORD-1028,Maple Dental,Keyboard,1,79,Sofia,Paid
+2026-11-10,ORD-1029,Northwind,Office chair,1,189,Mark,Refunded
+2026-11-10,ORD-1030,Kettle & Co,Office chair,1,189,Anna,Paid
+2026-11-10,ORD-1031,Harbor Cafe,Monitor stand,1,49,Sofia,Refunded
+2026-11-10,ORD-1032,Northwind,Desk lamp,4,39,Anna,Paid
+2026-11-10,ORD-1033,Pine Studio,Monitor stand,3,49,Sofia,Paid
+2026-11-10,ORD-1034,Kettle & Co,USB-C hub,3,35,Sofia,Paid
+2026-11-10,ORD-1035,Brightline LLC,Webcam,1,65,Sofia,Paid
+2026-11-11,ORD-1036,Harbor Cafe,Keyboard,4,79,Sofia,Paid
+2026-11-11,ORD-1037,Pine Studio,Desk lamp,1,39,Mark,Paid
+2026-11-11,ORD-1038,Harbor Cafe,USB-C hub,3,35,Mark,Paid
+2026-11-11,ORD-1039,Orbit Labs,Desk lamp,2,39,Anna,Paid
+2026-11-12,ORD-1040,Maple Dental,Desk lamp,1,39,Anna,Paid
+2026-11-12,ORD-1041,Northwind,USB-C hub,1,35,Anna,Paid
+2026-11-13,ORD-1042,Pine Studio,USB-C hub,3,35,Mark,Paid
+2026-11-13,ORD-1043,Maple Dental,Keyboard,2,79,Anna,Paid
+2026-11-13,ORD-1044,Kettle & Co,Desk lamp,3,39,Anna,Refunded
+2026-11-13,ORD-1045,Pine Studio,USB-C hub,1,35,Anna,Paid
+2026-11-13,ORD-1046,Northwind,Monitor stand,3,49,Sofia,Paid
+2026-11-13,ORD-1047,Brightline LLC,Monitor stand,3,49,Anna,Paid
+2026-11-14,ORD-1048,Kettle & Co,Keyboard,3,79,Sofia,Paid
+2026-11-14,ORD-1049,Brightline LLC,Webcam,3,65,Anna,Cancelled
+2026-11-14,ORD-1050,Orbit Labs,Monitor stand,1,49,Anna,Paid
+2026-11-15,ORD-1051,Pine Studio,Monitor stand,2,49,Anna,Paid
+2026-11-15,ORD-1052,Harbor Cafe,Keyboard,1,79,Sofia,Paid
+2026-11-16,ORD-1053,Pine Studio,USB-C hub,1,35,Sofia,Paid
+2026-11-16,ORD-1054,Kettle & Co,Keyboard,3,79,Mark,Paid
+2026-11-16,ORD-1055,Orbit Labs,Webcam,1,65,Mark,Paid
+2026-11-16,ORD-1056,Northwind,Webcam,3,65,Anna,Refunded
+2026-11-16,ORD-1057,Maple Dental,Webcam,3,65,Sofia,Paid
+2026-11-16,ORD-1058,Northwind,Keyboard,3,79,Mark,Paid
+2026-11-16,ORD-1059,Maple Dental,Keyboard,4,79,Sofia,Paid
+2026-11-17,ORD-1060,Atlas Print,Webcam,1,65,Sofia,Paid
+2026-11-18,ORD-1061,Kettle & Co,Office chair,3,189,Sofia,Refunded
+2026-11-18,ORD-1062,Kettle & Co,Office chair,2,189,Anna,Paid
+2026-11-18,ORD-1063,Kettle & Co,Desk lamp,3,39,Sofia,Paid
+2026-11-19,ORD-1064,Kettle & Co,Office chair,1,189,Sofia,Paid
+2026-11-19,ORD-1065,Atlas Print,Office chair,2,189,Mark,Paid
+2026-11-19,ORD-1066,Kettle & Co,Webcam,3,65,Sofia,Paid
+2026-11-19,ORD-1067,Northwind,Office chair,4,189,Mark,Paid
+2026-11-19,ORD-1068,Brightline LLC,Desk lamp,1,39,Sofia,Paid
+2026-11-19,ORD-1069,Atlas Print,Webcam,2,65,Mark,Cancelled
+2026-11-19,ORD-1070,Kettle & Co,Keyboard,2,79,Anna,Paid
+2026-11-20,ORD-1071,Orbit Labs,USB-C hub,2,35,Anna,Refunded
+2026-11-20,ORD-1072,Maple Dental,USB-C hub,4,35,Sofia,Paid
+2026-11-20,ORD-1073,Atlas Print,Keyboard,2,79,Sofia,Paid
+2026-11-20,ORD-1074,Kettle & Co,Desk lamp,2,39,Mark,Refunded
+2026-11-20,ORD-1075,Pine Studio,Desk lamp,4,39,Sofia,Paid
+2026-11-20,ORD-1076,Brightline LLC,USB-C hub,2,35,Sofia,Paid
+2026-11-20,ORD-1077,Atlas Print,USB-C hub,2,35,Mark,Paid
+2026-11-21,ORD-1078,Maple Dental,Desk lamp,2,39,Sofia,Paid
+2026-11-21,ORD-1079,Brightline LLC,USB-C hub,2,35,Mark,Paid
+2026-11-22,ORD-1080,Atlas Print,Office chair,4,189,Sofia,Cancelled
+2026-11-22,ORD-1081,Kettle & Co,USB-C hub,2,35,Sofia,Cancelled
+2026-11-22,ORD-1082,Maple Dental,Webcam,2,65,Anna,Paid
+2026-11-23,ORD-1083,Maple Dental,Desk lamp,4,39,Mark,Paid
+2026-11-23,ORD-1084,Harbor Cafe,Desk lamp,2,39,Sofia,Paid
+2026-11-23,ORD-1085,Pine Studio,Webcam,3,65,Anna,Paid
+2026-11-24,ORD-1086,Pine Studio,Webcam,2,65,Sofia,Paid
+2026-11-24,ORD-1087,Orbit Labs,Webcam,2,65,Mark,Paid
+2026-11-25,ORD-1088,Pine Studio,Monitor stand,1,49,Mark,Paid
+2026-11-25,ORD-1089,Northwind,Monitor stand,2,49,Anna,Paid
+2026-11-25,ORD-1090,Northwind,Office chair,4,189,Anna,Cancelled
+2026-11-25,ORD-1091,Pine Studio,Office chair,4,189,Mark,Paid
+2026-11-25,ORD-1092,Kettle & Co,USB-C hub,4,35,Sofia,Paid
+2026-11-25,ORD-1093,Maple Dental,USB-C hub,3,35,Sofia,Paid
+2026-11-26,ORD-1094,Kettle & Co,Webcam,1,65,Anna,Paid
+2026-11-26,ORD-1095,Atlas Print,Desk lamp,1,39,Mark,Paid
+2026-11-26,ORD-1096,Northwind,Desk lamp,3,39,Sofia,Paid
+2026-11-26,ORD-1097,Brightline LLC,USB-C hub,1,35,Anna,Paid
+2026-11-26,ORD-1098,Pine Studio,Webcam,4,65,Sofia,Paid
+2026-11-26,ORD-1099,Atlas Print,Keyboard,1,79,Sofia,Paid
+2026-11-27,ORD-1100,Orbit Labs,USB-C hub,2,35,Mark,Paid
+2026-11-27,ORD-1101,Harbor Cafe,USB-C hub,4,35,Sofia,Paid
+2026-11-27,ORD-1102,Harbor Cafe,USB-C hub,1,35,Mark,Paid
+2026-11-27,ORD-1103,Orbit Labs,Monitor stand,4,49,Anna,Paid
+2026-11-27,ORD-1104,Kettle & Co,Monitor stand,3,49,Anna,Paid
+2026-11-27,ORD-1105,Pine Studio,Office chair,4,189,Mark,Paid
+2026-11-28,ORD-1106,Pine Studio,Monitor stand,4,49,Anna,Paid
+2026-11-29,ORD-1107,Harbor Cafe,Office chair,3,189,Mark,Paid
+2026-11-29,ORD-1108,Atlas Print,Webcam,1,65,Anna,Paid
+2026-11-30,ORD-1109,Orbit Labs,USB-C hub,3,35,Mark,Paid
+2026-11-30,ORD-1110,Kettle & Co,Keyboard,3,79,Sofia,Paid
+2026-11-30,ORD-1111,Kettle & Co,Monitor stand,3,49,Mark,Paid
+2026-11-30,ORD-1112,Pine Studio,Office chair,1,189,Mark,Paid
+2026-11-30,ORD-1113,Maple Dental,Desk lamp,4,39,Mark,Paid
+2026-12-01,ORD-1114,Orbit Labs,Desk lamp,2,39,Mark,Paid
+2026-12-01,ORD-1115,Orbit Labs,USB-C hub,4,35,Mark,Paid
+2026-12-01,ORD-1116,Orbit Labs,Keyboard,3,79,Mark,Paid
+2026-12-01,ORD-1117,Atlas Print,Office chair,1,189,Sofia,Paid
+2026-12-01,ORD-1118,Maple Dental,Monitor stand,1,49,Mark,Paid
+2026-12-01,ORD-1119,Orbit Labs,Desk lamp,4,39,Mark,Paid
+2026-12-01,ORD-1120,Brightline LLC,Office chair,3,189,Sofia,Paid
+2026-12-02,ORD-1121,Harbor Cafe,USB-C hub,4,35,Anna,Paid
+2026-12-02,ORD-1122,Atlas Print,Office chair,1,189,Anna,Paid
+2026-12-03,ORD-1123,Maple Dental,Desk lamp,1,39,Anna,Refunded
+2026-12-03,ORD-1124,Brightline LLC,Keyboard,2,79,Sofia,Paid
+2026-12-03,ORD-1125,Harbor Cafe,USB-C hub,4,35,Mark,Paid
+2026-12-03,ORD-1126,Pine Studio,Office chair,1,189,Sofia,Paid
+2026-12-03,ORD-1127,Brightline LLC,Office chair,3,189,Mark,Paid
+2026-12-04,ORD-1128,Orbit Labs,Webcam,4,65,Sofia,Paid
+2026-12-04,ORD-1129,Maple Dental,Webcam,2,65,Mark,Paid
+2026-12-05,ORD-1130,Atlas Print,USB-C hub,4,35,Anna,Paid
+2026-12-06,ORD-1131,Pine Studio,Monitor stand,1,49,Mark,Paid
+2026-12-06,ORD-1132,Atlas Print,Office chair,2,189,Sofia,Paid
+2026-12-07,ORD-1133,Kettle & Co,Webcam,4,65,Anna,Paid
+2026-12-07,ORD-1134,Harbor Cafe,Monitor stand,2,49,Mark,Paid
+2026-12-07,ORD-1135,Harbor Cafe,USB-C hub,4,35,Anna,Paid
+2026-12-07,ORD-1136,Pine Studio,Desk lamp,3,39,Mark,Paid
+2026-12-07,ORD-1137,Atlas Print,USB-C hub,1,35,Anna,Paid
+2026-12-08,ORD-1138,Orbit Labs,Keyboard,1,79,Mark,Paid
+2026-12-08,ORD-1139,Pine Studio,Desk lamp,4,39,Anna,Paid
+2026-12-09,ORD-1140,Kettle & Co,Keyboard,1,79,Sofia,Paid
+2026-12-09,ORD-1141,Kettle & Co,Office chair,1,189,Anna,Paid
+2026-12-09,ORD-1142,Brightline LLC,Monitor stand,1,49,Anna,Paid
+2026-12-09,ORD-1143,Maple Dental,Webcam,2,65,Sofia,Paid
+2026-12-09,ORD-1144,Harbor Cafe,USB-C hub,4,35,Anna,Paid
+2026-12-09,ORD-1145,Maple Dental,Webcam,4,65,Sofia,Refunded
+2026-12-09,ORD-1146,Harbor Cafe,Office chair,2,189,Sofia,Paid
+2026-12-09,ORD-1147,Pine Studio,Webcam,3,65,Mark,Paid
+2026-12-10,ORD-1148,Kettle & Co,Keyboard,1,79,Sofia,Paid
+2026-12-10,ORD-1149,Northwind,Office chair,3,189,Sofia,Paid
+2026-12-10,ORD-1150,Northwind,USB-C hub,1,35,Mark,Paid
+2026-12-10,ORD-1151,Atlas Print,USB-C hub,1,35,Anna,Cancelled
+2026-12-10,ORD-1152,Brightline LLC,Keyboard,2,79,Sofia,Paid
+2026-12-10,ORD-1153,Brightline LLC,Desk lamp,2,39,Sofia,Paid
+2026-12-11,ORD-1154,Pine Studio,Keyboard,1,79,Mark,Paid
+2026-12-11,ORD-1155,Atlas Print,USB-C hub,3,35,Sofia,Paid
+2026-12-11,ORD-1156,Harbor Cafe,Webcam,2,65,Sofia,Paid
+2026-12-11,ORD-1157,Kettle & Co,Webcam,1,65,Sofia,Paid
+2026-12-11,ORD-1158,Brightline LLC,Keyboard,2,79,Anna,Paid
+2026-12-11,ORD-1159,Atlas Print,Monitor stand,4,49,Sofia,Paid
+2026-12-11,ORD-1160,Northwind,Keyboard,4,79,Sofia,Paid
+2026-12-12,ORD-1161,Harbor Cafe,Keyboard,3,79,Sofia,Paid
+2026-12-12,ORD-1162,Harbor Cafe,USB-C hub,3,35,Anna,Cancelled
+2026-12-12,ORD-1163,Maple Dental,Monitor stand,3,49,Mark,Paid
+2026-12-12,ORD-1164,Atlas Print,Office chair,3,189,Anna,Paid
+2026-12-13,ORD-1165,Kettle & Co,Office chair,1,189,Anna,Refunded
+2026-12-13,ORD-1166,Brightline LLC,Monitor stand,2,49,Mark,Paid
+2026-12-13,ORD-1167,Northwind,Webcam,1,65,Anna,Refunded
+2026-12-13,ORD-1168,Pine Studio,Keyboard,1,79,Anna,Paid
+2026-12-12,ORD-1005,Northwind,Keyboard,1,79,Mark,Paid
+12/13/2026x,ORD-9001,Orbit Labs,Webcam,2,65,Anna,Paid
+2026-12-13,ORD-9002,Pine Studio,Desk lamp,two,39,Sofia,Paid
+2026-12-13,ORD-9003,Atlas Print,USB-C hub,1,35,Mark,Pending

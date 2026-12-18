@@ -1,0 +1,10 @@
+{
+  "name": "sheets-sales-report",
+  "private": true,
+  "description": "Google Sheets + Apps Script weekly sales report with email and daily trigger (demo)",
+  "scripts": {
+    "test": "node --test test/report.test.js",
+    "sample": "node scripts/make-sample.js",
+    "preview": "node scripts/preview.js"
+  }
+}
